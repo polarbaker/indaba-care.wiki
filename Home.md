@@ -21,31 +21,20 @@ Indaba Care is a mobile-first application designed to help parents and nannies m
 
 This Wiki serves as the central knowledge base for the Indaba Care project. Here's what you'll find:
 
+### Development & Setup
+[![Development](https://img.shields.io/badge/Development-4A90E2?style=for-the-badge&logoColor=white)](https://github.com/polarbaker/indaba-care/blob/main/SETUP_ENV.md)
+
 * [Getting Started](https://github.com/polarbaker/indaba-care/blob/main/SETUP_ENV.md) - Set up your development environment
 * [Architecture](https://github.com/polarbaker/indaba-care/blob/main/README.md) - Understand how our system works
+
+### Backend & Data
+[![Firebase](https://img.shields.io/badge/Firebase-F5A623?style=for-the-badge&logo=firebase&logoColor=white)](https://github.com/polarbaker/indaba-care/blob/main/.env.demo)
+
 * [Firebase Setup](https://github.com/polarbaker/indaba-care/blob/main/.env.demo) - Details about our Firebase configuration
+
+### Design & User Experience
+[![Design](https://img.shields.io/badge/Design-7ED321?style=for-the-badge&logo=figma&logoColor=white)](https://github.com/polarbaker/indaba-care/blob/main/UI_UX_DESIGN_GUIDE.md)
+
 * [Design System](https://github.com/polarbaker/indaba-care/blob/main/UI_UX_DESIGN_GUIDE.md) - UI/UX guidelines and components
 * [Non-Technical Guides](https://github.com/polarbaker/indaba-care/blob/main/INDABA_CARE_VISUAL_GUIDE_FOR_NONTECHNICAL_TEAM.md) - For team members without coding experience
 * [GitHub for Designers](https://github.com/polarbaker/indaba-care/blob/main/GITHUB_FOR_DESIGNERS.md) - Using GitHub without coding knowledge
-
-## For New Team Members
-
-Welcome to the Indaba Care team! 👋
-
-If you're new here, we recommend starting with these resources:
-
-1. [Project Overview](https://github.com/polarbaker/indaba-care/blob/main/README.md) - Understand our mission and goals
-2. [Environment Setup](https://github.com/polarbaker/indaba-care/blob/main/SETUP_ENV.md) - Get your local development environment running
-3. [Your First Contribution](https://github.com/polarbaker/indaba-care/blob/main/GITHUB_FOR_DESIGNERS.md) - Step-by-step guide to making your first change
-
-## Additional Resources
-
-* [Full Documentation PDFs](https://github.com/polarbaker/indaba-care/tree/main)
-* [NotebookLM Interactive Guide](https://notebooklm.google.com/) - Ask questions about our codebase
-* [Team Contact Information](./Team-Contacts)
-
----
-
-<div align="right">
-  <em>Last updated: May 13, 2025</em>
-</div>
