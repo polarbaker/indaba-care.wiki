@@ -1,66 +1,51 @@
 # Welcome to Indaba Care
 
-<p align="center">
-  <img src="https://via.placeholder.com/600x200/4A90E2/FFFFFF?text=Indaba+Care" alt="Indaba Care Logo" width="600" />
-</p>
+<div align="center">
+  <img src="public/images/Indaba%20Care%20Logo.jpeg" alt="Indaba Care Logo" width="300"/>
+  <p><em>Connecting families and caregivers, even when offline</em></p>
+</div>
 
 ## About Indaba Care
 
-Indaba Care is an offline-first mobile application designed to connect parents and nannies in South Africa, enabling seamless childcare management even in areas with limited internet connectivity.
+Indaba Care is a mobile-first application designed to help parents and nannies manage childcare activities. Our app works even without internet connection, making it perfect for caregivers in areas with limited connectivity.
 
-Our mission is to improve childcare through technology that works reliably for everyone, regardless of their internet situation or technical background.
+### Key Features
 
-## Using This Wiki
+* **Offline-First Architecture**: Record activities even without internet connection
+* **Photo Sharing**: Securely share moments between caregivers and parents
+* **Activity Tracking**: Log meals, naps, learning activities, and more
+* **Family Management**: Connect multiple caregivers to a family
+* **Health Records**: Keep track of medications, allergies, and other health information
 
-This wiki serves as the central knowledge repository for the Indaba Care project. Here you'll find comprehensive documentation for both technical and non-technical team members.
+## Documentation Overview
 
-### Quick Navigation
+This Wiki serves as the central knowledge base for the Indaba Care project. Here's what you'll find:
 
 * [Getting Started](./Getting-Started) - Set up your development environment
-* [Architecture](./Architecture) - Understand how the system works
-* [Design System](./Design-System) - UI/UX patterns and components
-* [Firebase Guide](./Firebase-Guide) - Working with our Firebase backend
-* [Developer Workflow](./Developer-Workflow) - Coding standards and processes
-* [Deployment](./Deployment) - How to deploy new versions
+* [Architecture](./Architecture) - Understand how our system works
+* [Firebase Setup](./Firebase-Setup) - Details about our Firebase configuration
+* [Design System](./Design-System) - UI/UX guidelines and components
+* [Non-Technical Guides](./Non-Technical-Guides) - For team members without coding experience
+* [Deployment](./Deployment) - How we deploy and maintain the application
 
-## For Non-Technical Team Members
+## For New Team Members
 
-If you're not a developer, these sections are designed specifically for you:
+Welcome to the Indaba Care team! 👋
 
-* [Visual Guide for Non-Technical Team](./Visual-Guide) - Understand the project without technical jargon
-* [UI/UX Designer Guide](./Designer-Guide) - How to contribute designs without coding
-* [GitHub for Designers](./GitHub-for-Designers) - Using GitHub without writing code
+If you're new here, we recommend starting with these resources:
 
-## Key Features
+1. [Project Overview](./Project-Overview) - Understand our mission and goals
+2. [Environment Setup](./Environment-Setup) - Get your local development environment running
+3. [Your First Contribution](./Your-First-Contribution) - Step-by-step guide to making your first change
 
-* **Offline-First Architecture**: Works without constant internet connection
-* **Real-Time Synchronization**: Data syncs automatically when connection is available
-* **Photo Sharing**: Securely share photos between parents and caregivers
-* **Activity Tracking**: Log meals, naps, activities, and milestones
-* **Family Management**: Connect multiple caregivers to a family
+## Additional Resources
 
-## Technical Stack
+* [Full Documentation PDFs](https://github.com/polarbaker/indaba-care/tree/main)
+* [NotebookLM Interactive Guide](https://notebooklm.google.com/) - Ask questions about our codebase
+* [Team Contact Information](./Team-Contacts)
 
-* **Frontend**: React, Next.js
-* **Database**: Firebase Firestore
-* **Authentication**: Firebase Auth
-* **Storage**: Firebase Storage (with emulator for development)
-* **Local Data**: PouchDB for offline capabilities
+---
 
-## Resources
-
-* [Full Documentation (PDFs)](./Documentation-PDFs)
-* [Interactive Guide (NotebookLM)](https://notebooklm.google.com/your-notebook-link)
-* [Design Assets (Figma)](https://figma.com/your-figma-link)
-
-## Getting Help
-
-If you can't find what you need in the wiki, reach out:
-
-* Technical questions: [#dev-help](link-to-slack-channel)
-* Design questions: [#design-team](link-to-slack-channel)
-* General questions: [#indaba-care-team](link-to-slack-channel)
-
-<p align="center">
+<div align="right">
   <em>Last updated: May 13, 2025</em>
-</p>
+</div>
