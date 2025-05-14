@@ -6,13 +6,13 @@
 
 ### 📋 **Profile**
 
-* Personal info (name, availability, certifications)
-* Family profile access (child name, age, parents, home context)
-* Certification tracking (required hours, continuing education)
+* Personal info (name, location, availability, certifications)
+* Family profile access (child name, age, parents, home context/details)
+* Certification tracking (required hours, continuing education, next certifications)
 
 ### 🧠 **Observations & Notes**
 
-* Log child observations (text, audio, or checklist)
+* Log child observations (text, audio, video, or checklist)
 * "Notes to Self" (private, saved locally)
 
   * Evergreen notes (stored permanently)
@@ -22,12 +22,12 @@
 
 * Send:
 
-  * Development updates to parent
-  * Content/child-related questions
+  * Development updates to parent (gets summarized in a daily update)
+  * Content/child-related questions (answered by AI, can direct to resources)
 * Receive:
 
   * Messages from parents
-  * AI-generated summaries of shared logs
+  * AI-generated summaries of shared logs (reminders about schedule, updates from parents while the nanny was gone, etc.)
 * Approve/edit AI-suggested milestone tags
 
 ### 📚 **Resources Hub**
@@ -35,12 +35,13 @@
 * Curated resources (video/articles/tips) by child age & development domain
 * Download for offline viewing
 * Personalized suggestions based on observations
+* Saved/favorited resources
 
 ### 📈 **Progress Tracker**
 
 * Track personal certifications
-* Log professional development hours
-* See continuing education goals and requirements
+* Log worked hours and professional development hours
+* See continuing education goals and requirements for membership requirements
 
 ### 🗣 **Feedback Form**
 
@@ -52,39 +53,38 @@
 
 ### 📋 **Profile**
 
-* Parent profile + child profile (name, DOB, milestones)
+* Parent profile + child profile (name, DOB, milestones, allergies/medical information)
 * Home environment (editable, for better nanny context)
 
 ### 🔍 **View Nanny Profile**
 
 * See nanny availability, hours worked, certification status
+* Summary of nanny engagement for reporting (hours worked)
 
 ### 💬 **AI Chat & Messaging**
 
 * Send:
 
-  * Requests or questions to nanny
+  * Requests or questions to nanny (sent immediately)
+  * Development updates to nanny (gets summarized in a daily update)
+  * Content/child-related questions (answered by AI, can direct to resources)
+
 * Receive:
 
-  * Development updates from nanny
-  * AI summaries of child logs
-* Flag interest in specific training for nanny (non-mandatory)
+  * Pop-up questions from nanny (received immediately)
+  * AI summaries of child logs (once daily, reviewed and edited by nanny before sent)
 
 ### 🧠 **Child Development Tracker**
 
-* View child’s milestones (current and completed)
+* View child’s milestones (current and completed) updated by both parent and nanny
+* See timeline of milestones
 * Access relevant resources for each milestone
 
 ### 📚 **Resources Hub**
 
 * Curated content for parents (tagged by age/milestone)
-* Tips for supporting child development at home
-
-### 📊 **Bird’s Eye View**
-
-* Timeline of milestones
-* History of logged observations
-* Summary of nanny engagement
+* Tips for supporting child development at home and with nanny
+* Saved/favorited resources
 
 ### 🗣 **Feedback Form**
 
