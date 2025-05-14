@@ -1,7 +1,3 @@
-Absolutely. Here's a **comprehensive feature list** for the Indaba Care MVP, synthesizing the whiteboard image and your answers into structured modules for each user type, plus cross-cutting platform features.
-
----
-
 # ✅ **Indaba Care MVP – Full Feature List**
 
 ---
@@ -160,7 +156,3 @@ Absolutely. Here's a **comprehensive feature list** for the Indaba Care MVP, syn
 * **Phase 1**: Core resource library + messaging + milestone logging
 * **Phase 2**: Mini continuing education video modules
 * **Phase 3**: Optional agency dashboards + advanced AI coaching
-
----
-
-Would you like this turned into a product roadmap or prioritized backlog next?
